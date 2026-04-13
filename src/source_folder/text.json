@@ -1,0 +1,47 @@
+{
+  "inquiryGroup": {
+    "inquiryRef": "KY6236221",
+    "hookInquiryId": "WEB-20251209-299775",
+    "country": "Cayman Islands",
+    "region": "",
+    "startDate": "2025-12-22T00:00:00.000Z",
+    "endDate": "2025-12-23T00:00:00.000Z",
+    "firstName": "Alona",
+    "lastName": "Testing",
+    "email": "myshko.alona@gmail.com",
+    "phone": "+13850240000",
+    "guestNote": ""
+  },
+  "inquirySlots": [
+    {
+      "inquiryCode": "",
+      "inquiryLink": "http://localhost:3005/cayman-islands/custom-trip?linkId=6964d96c5b4f41095d44d31b",
+      "boat": "32ft TEST BOAT",
+      "boatLink": "http://localhost:3005/cayman-islands/boat/32ft-boston-whaler-outrage-cabin",
+      "duration": 4,
+      "meetingPoint": "Cayman Islands Yacht Club",
+      "meetingPointFee": 0,
+      "meetingPointLink": "https://maps.app.goo.gl/btmnZpS865H39Gig8",
+      "totalActivities": 2,
+      "activities": [
+        {
+          "name": "Stingray City",
+          "fee": 0
+        },
+        {
+          "name": "Snorkeling",
+          "fee": 0
+        }
+      ],
+      "pace": "standard",
+      "adults": 7,
+      "kids": 3,
+      "additionalGuests": 2,
+      "additionalGuestFee": 50,
+      "baseRate": 1400,
+      "total": 1567.5,
+      "currency": "USD",
+      "taxes": 67.5
+    }
+  ]
+}
